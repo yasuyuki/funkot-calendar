@@ -284,6 +284,34 @@
       "last_sync_error": null,
       "google_event_id": "gvibtdup5748igmafi9bm6pamk",
       "last_synced_at": "2026-10-30T12:12:00+09:00"
+    },
+    {
+      "id": "bayanganobat-2027-01-10",
+      "summary": "BAYANGAN OBAT（FUNKOT オンリー・新春）",
+      "location": "高円寺yakusyu",
+      "start": "2027-01-10T15:00:00+09:00",
+      "end": "2027-01-10T20:40:00+09:00",
+      "url": "https://x.com/sige1225/status/2121208835151159765",
+      "source": "X @sige1225 (RT jamojisan1428)",
+      "notes": "funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。",
+      "status": "confirmed",
+      "sync_state": "pending",
+      "google_event_id": "jgpshr8c0op1dmmbt2g6i08oh0",
+      "last_sync_error": "GitHub push: ERROR GH_FUNKOT_CALENDAR_TOKEN未設定 (Google済)"
+    },
+    {
+      "id": "clickers-delight-2026-11-28",
+      "summary": "【Funkot?】Clicker's Delight（クリッカーズ）",
+      "location": "渋谷 Another Dimension",
+      "start": "2026-11-28T16:00:00+09:00",
+      "end": "2026-11-28T22:00:00+09:00",
+      "url": "https://x.com/i/status/2122280250579292637",
+      "source": "X @totsumal 出演告知（主催 @nikoled14 のRT元 https://x.com/i/status/2122309921777811922）",
+      "notes": "確度根拠: 監視Funkot DJ totsumal が一般イベント（インターネットミュージックのパーティ）に出演。Funkot明記なし。2000yen/2d。GUEST KAN TAKAHIKO, illegacy / DJs tomad, nagomu tamaki, Nikol, O-TO, totsumal。本人枠時刻は未公表。",
+      "status": "tentative",
+      "sync_state": "pending",
+      "google_event_id": "auqfa1lieaf6v7i4v20ep3q674",
+      "last_sync_error": "GitHub ICS push: GH_FUNKOT_CALENDAR_TOKEN未設定 (Google synced)"
     }
   ],
   "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"

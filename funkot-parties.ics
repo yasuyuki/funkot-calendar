@@ -180,6 +180,17 @@ URL:https://x.com/dng_funky/status/2113127706363879738
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:clickers-delight-2026-11-28@funkot-parties.yasuyuki
+DTSTAMP:20261030T030800Z
+DTSTART;TZID=Asia/Tokyo:20261128T160000
+DTEND;TZID=Asia/Tokyo:20261128T220000
+SUMMARY:【Funkot?】Clicker's Delight（クリッカーズ）
+LOCATION:渋谷 Another Dimension
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ totsumal が一般イベント（インターネットミュージックのパーティ）に出演。Funkot明記なし。2000yen/2d。GUEST KAN TAKAHIKO\, illegacy / DJs tomad\, nagomu tamaki\, Nikol\, O-TO\, totsumal。本人枠時刻は未公表。\nhttps://x.com/i/status/2122280250579292637\nsource: X @totsumal 出演告知（主催 @nikoled14 のRT元 https://x.com/i/status/2122309921777811922）
+URL:https://x.com/i/status/2122280250579292637
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:be-music-squad-2-2026-11-29@funkot-parties.yasuyuki
 DTSTAMP:20261023T091541Z
 DTSTART;TZID=Asia/Tokyo:20261129T135000
@@ -209,5 +220,15 @@ SUMMARY:Enak Angel 2nd
 LOCATION:大阪 東梅田 MEMEME（お初天神通り）
 DESCRIPTION:大阪発のFunkotパーティー Enak Angel 第2回（初のリアル開催）。当日 2500円+1D600円、ADV予約で500円引き（12/27 13:00 まで）。Guest: Richiter\, DJtagosaku（DDB-DJ™）/ VJ: SIDE-7 / Resident: るえ\, nuxyotaurus\, Donchan\, TeNgusa。https://www.mememe.info/\nhttps://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf\nsource: kokuchune（nuxyotaurus）/ X @nuxyotaurus 2113239638047699248（RT Richiter→jamojisan1428）
 URL:https://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf
+END:VEVENT
+BEGIN:VEVENT
+UID:bayanganobat-2027-01-10@funkot-parties.yasuyuki
+DTSTAMP:20261030T030800Z
+DTSTART;TZID=Asia/Tokyo:20270110T150000
+DTEND;TZID=Asia/Tokyo:20270110T204000
+SUMMARY:BAYANGAN OBAT（FUNKOT オンリー・新春）
+LOCATION:高円寺yakusyu
+DESCRIPTION:funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。\nhttps://x.com/sige1225/status/2121208835151159765\nsource: X @sige1225 (RT jamojisan1428)
+URL:https://x.com/sige1225/status/2121208835151159765
 END:VEVENT
 END:VCALENDAR
