@@ -202,6 +202,16 @@ URL:https://x.com/i/status/2112482418720665893
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:gilepas-2026-12-19@funkot-parties.yasuyuki
+DTSTAMP:20261030T030800Z
+DTSTART;TZID=Asia/Tokyo:20261219T130000
+DTEND;TZID=Asia/Tokyo:20261219T190000
+SUMMARY:GILEPAS（Funkot Party）
+LOCATION:雨のワルツ（名古屋市中区栄4-4-9 西新ビル4F）
+DESCRIPTION:確度根拠: 「Funkot Party」明記。¥2000(w1D)。DJ nuxyotaurus/CREADEL/Hayate/maxa/null/みのむし/漆黒のマル VJ ridawai。\nhttps://x.com/nuxyotaurus/status/2128468250862477685\nsource: X funkot_info RT of @nuxyotaurus（ポスター画像確認）
+URL:https://x.com/nuxyotaurus/status/2128468250862477685
+END:VEVENT
+BEGIN:VEVENT
 UID:uchiage-funkot-2026-12-26@funkot-parties.yasuyuki
 DTSTAMP:20261023T091541Z
 DTSTART;TZID=Asia/Tokyo:20261226T133000
@@ -220,6 +230,16 @@ SUMMARY:Enak Angel 2nd
 LOCATION:大阪 東梅田 MEMEME（お初天神通り）
 DESCRIPTION:大阪発のFunkotパーティー Enak Angel 第2回（初のリアル開催）。当日 2500円+1D600円、ADV予約で500円引き（12/27 13:00 まで）。Guest: Richiter\, DJtagosaku（DDB-DJ™）/ VJ: SIDE-7 / Resident: るえ\, nuxyotaurus\, Donchan\, TeNgusa。https://www.mememe.info/\nhttps://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf\nsource: kokuchune（nuxyotaurus）/ X @nuxyotaurus 2113239638047699248（RT Richiter→jamojisan1428）
 URL:https://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf
+END:VEVENT
+BEGIN:VEVENT
+UID:enak-banger-vrc-2026-12-28@funkot-parties.yasuyuki
+DTSTAMP:20261030T030800Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Funkot Party ENAK BANGER（VRChat）
+LOCATION:VRChat（VRC Group https://vrc.group/ENAKBG.1988）
+DESCRIPTION:確度根拠: 「Funkot Party」明記。次回12/28(月)開催、続報待ち。時刻未定。\nhttps://x.com/ponhayate_vrc/status/2127970109256040876\nsource: X funkot_info RT of @ponhayate_vrc
+URL:https://x.com/ponhayate_vrc/status/2127970109256040876
 END:VEVENT
 BEGIN:VEVENT
 UID:bayanganobat-2027-01-10@funkot-parties.yasuyuki
