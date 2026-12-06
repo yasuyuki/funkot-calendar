@@ -251,4 +251,15 @@ LOCATION:高円寺yakusyu
 DESCRIPTION:funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。\nhttps://x.com/sige1225/status/2121208835151159765\nsource: X @sige1225 (RT jamojisan1428)
 URL:https://x.com/sige1225/status/2121208835151159765
 END:VEVENT
+BEGIN:VEVENT
+UID:sinapsis-2027-01-30@funkot-parties.yasuyuki
+DTSTAMP:20261030T030800Z
+DTSTART;TZID=Asia/Tokyo:20270130T140000
+DTEND;TZID=Asia/Tokyo:20270130T200000
+SUMMARY:【Funkot?】MAKINAパーティ Sinapsis（わむわむ出演）
+LOCATION:会場未確認（告知: melon3_ / #sinapsisjpn）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場未確認。\nhttps://x.com/_Wam_jp/status/2129206392171237554\nsource: X _Wam_jp (own post + RT of @melon3_)
+URL:https://x.com/_Wam_jp/status/2129206392171237554
+STATUS:TENTATIVE
+END:VEVENT
 END:VCALENDAR
