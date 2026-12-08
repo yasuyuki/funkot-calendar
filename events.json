@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-10-30T12:08:00+09:00",
+ "updated_at": "2026-12-08T12:35:00+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -347,16 +347,28 @@
   {
    "id": "sinapsis-2027-01-30",
    "summary": "【Funkot?】MAKINAパーティ Sinapsis（わむわむ出演）",
-   "location": "会場未確認（告知: melon3_ / #sinapsisjpn）",
+   "location": "IV AKIHABARA",
    "start": "2027-01-30T14:00:00+09:00",
    "end": "2027-01-30T20:00:00+09:00",
    "url": "https://x.com/_Wam_jp/status/2129206392171237554",
    "source": "X _Wam_jp (own post + RT of @melon3_)",
-   "notes": "確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場未確認。",
+   "notes": "確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場 IV AKIHABARA（2026-12-08 確認: Wam が RT した @shirayukizarame 出演告知 2129410517567701296「┇@ IV AKIHABARA」）。",
    "status": "tentative",
    "sync_state": "pending",
-   "google_event_id": null,
+   "google_event_id": "58kkpogfel84li237stmuanp64",
    "last_sync_error": null
+  },
+  {
+   "id": "countdown-akihabara-2026-12-31",
+   "summary": "【Funkot?】カウントダウン秋葉原（わむわむ出演）",
+   "location": "IV AKIHABARA（東京都千代田区外神田6丁目15-15 高沢ビル B1F）",
+   "start": "2026-12-31T14:00:00+09:00",
+   "end": "2027-01-01T04:00:00+09:00",
+   "url": "https://x.com/_Wam_jp/status/2129889063759188397",
+   "source": "X _Wam_jp 出演告知（引用 @iv_akihabara フルラインナップ 2129887176494309390・フライヤー画像確認）",
+   "notes": "確度根拠: 監視Funkot DJ わむわむ(_Wam_jp)が一般のカウントダウンパーティに出演。本人告知は「Makinaやります」で Funkot 明記なし。フライヤーの ▲IV AKIHABARA(B1F) FLOOR 出演者一覧に Wam 掲載。2026/12/31(木)14:00〜28:00（=1/1 04:00）。ADV ¥2,500+1D / DOOR ¥3,000+1D / アフター23 ¥1,500+1D。本人枠の時刻は未公表。主催告知 https://x.com/iv_akihabara/status/2129887176494309390 / 前売 http://livepocket.jp/e/pp5vu",
+   "status": "tentative",
+   "sync_state": "pending"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"

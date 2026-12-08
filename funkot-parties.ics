@@ -242,6 +242,17 @@ DESCRIPTION:確度根拠: 「Funkot Party」明記。次回12/28(月)開催、�
 URL:https://x.com/ponhayate_vrc/status/2127970109256040876
 END:VEVENT
 BEGIN:VEVENT
+UID:countdown-akihabara-2026-12-31@funkot-parties.yasuyuki
+DTSTAMP:20261208T033500Z
+DTSTART;TZID=Asia/Tokyo:20261231T140000
+DTEND;TZID=Asia/Tokyo:20270101T040000
+SUMMARY:【Funkot?】カウントダウン秋葉原（わむわむ出演）
+LOCATION:IV AKIHABARA（東京都千代田区外神田6丁目15-15 高沢ビル B1F）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ わむわむ(_Wam_jp)が一般のカウントダウンパーティに出演。本人告知は「Makinaやります」で Funkot 明記なし。フライヤーの ▲IV AKIHABARA(B1F) FLOOR 出演者一覧に Wam 掲載。2026/12/31(木)14:00〜28:00（=1/1 04:00）。ADV ¥2\,500+1D / DOOR ¥3\,000+1D / アフター23 ¥1\,500+1D。本人枠の時刻は未公表。主催告知 https://x.com/iv_akihabara/status/2129887176494309390 / 前売 http://livepocket.jp/e/pp5vu\nhttps://x.com/_Wam_jp/status/2129889063759188397\nsource: X _Wam_jp 出演告知（引用 @iv_akihabara フルラインナップ 2129887176494309390・フライヤー画像確認）
+URL:https://x.com/_Wam_jp/status/2129889063759188397
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:bayanganobat-2027-01-10@funkot-parties.yasuyuki
 DTSTAMP:20261030T030800Z
 DTSTART;TZID=Asia/Tokyo:20270110T150000
@@ -257,8 +268,8 @@ DTSTAMP:20261030T030800Z
 DTSTART;TZID=Asia/Tokyo:20270130T140000
 DTEND;TZID=Asia/Tokyo:20270130T200000
 SUMMARY:【Funkot?】MAKINAパーティ Sinapsis（わむわむ出演）
-LOCATION:会場未確認（告知: melon3_ / #sinapsisjpn）
-DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場未確認。\nhttps://x.com/_Wam_jp/status/2129206392171237554\nsource: X _Wam_jp (own post + RT of @melon3_)
+LOCATION:IV AKIHABARA
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場 IV AKIHABARA（2026-12-08 確認: Wam が RT した @shirayukizarame 出演告知 2129410517567701296「┇@ IV AKIHABARA」）。\nhttps://x.com/_Wam_jp/status/2129206392171237554\nsource: X _Wam_jp (own post + RT of @melon3_)
 URL:https://x.com/_Wam_jp/status/2129206392171237554
 STATUS:TENTATIVE
 END:VEVENT
