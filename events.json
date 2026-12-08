@@ -354,9 +354,10 @@
    "source": "X _Wam_jp (own post + RT of @melon3_)",
    "notes": "確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場 IV AKIHABARA（2026-12-08 確認: Wam が RT した @shirayukizarame 出演告知 2129410517567701296「┇@ IV AKIHABARA」）。",
    "status": "tentative",
-   "sync_state": "pending",
+   "sync_state": "synced",
    "google_event_id": "58kkpogfel84li237stmuanp64",
-   "last_sync_error": null
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-08T12:40:00+09:00"
   },
   {
    "id": "countdown-akihabara-2026-12-31",
@@ -368,7 +369,10 @@
    "source": "X _Wam_jp 出演告知（引用 @iv_akihabara フルラインナップ 2129887176494309390・フライヤー画像確認）",
    "notes": "確度根拠: 監視Funkot DJ わむわむ(_Wam_jp)が一般のカウントダウンパーティに出演。本人告知は「Makinaやります」で Funkot 明記なし。フライヤーの ▲IV AKIHABARA(B1F) FLOOR 出演者一覧に Wam 掲載。2026/12/31(木)14:00〜28:00（=1/1 04:00）。ADV ¥2,500+1D / DOOR ¥3,000+1D / アフター23 ¥1,500+1D。本人枠の時刻は未公表。主催告知 https://x.com/iv_akihabara/status/2129887176494309390 / 前売 http://livepocket.jp/e/pp5vu",
    "status": "tentative",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "ucvtaclb4rc03m4lja2l300t3o",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-08T12:40:00+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
