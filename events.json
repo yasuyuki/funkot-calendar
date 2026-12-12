@@ -373,6 +373,32 @@
    "google_event_id": "ucvtaclb4rc03m4lja2l300t3o",
    "last_sync_error": null,
    "last_synced_at": "2026-12-08T12:40:00+09:00"
+  },
+  {
+   "id": "xgeeks-vol7-2027-04-24",
+   "summary": "【Funkot?】XGeeks vol.7 5th Anniversary（Wam VB 出演）",
+   "location": "CIRCUS TOKYO（渋谷）",
+   "start": "2027-04-24T14:00:00+09:00",
+   "end": "2027-04-24T21:00:00+09:00",
+   "url": "https://x.com/_Wam_jp/status/2130622188978053456",
+   "source": "X _Wam_jp 出演告知（引用・チケット https://livepocket.jp/e/ulb1s）",
+   "notes": "確度根拠: 監視Funkot DJ Wam VB(_Wam_jp) が「Funkot他🇮🇩ジャンルでやっていきます」と告知。アニメ×Bass Music の一般イベントで Funkot が中心かは不明。2027/04/24(土) 14:00-21:00、前売¥4,000/学割¥3,000。本人枠時刻は未公表。",
+   "status": "tentative",
+   "sync_state": "pending",
+   "last_sync_error": null
+  },
+  {
+   "id": "concentration-another-dimension-2027-01-23",
+   "summary": "【Funkot?】Concentration（totsumal 出演）",
+   "location": "渋谷 Another Dimension",
+   "start": "2027-01-23T23:00:00+09:00",
+   "end": "2027-01-24T04:00:00+09:00",
+   "url": "https://x.com/dng_funky/status/2131383722046017808",
+   "source": "X totsumal RT（@dng_funky 告知・画像添付）",
+   "notes": "確度根拠: 監視Funkot主催 totsumal が出演（出演: ankokushinwa/bmi36/DAI-NAGON/Othermoon/sa2e/totsumal）。『様々なサンプリングダンスミュージック』のパーティで Funkot 明記なし。告知文は 2026/01/23(土) と書かれているが土曜は 2027/01/23 のため 2027 年と判断（要確認）。1000yen/no drink or 2000yen/2 drink。本人枠時刻は未公表。",
+   "status": "tentative",
+   "sync_state": "pending",
+   "last_sync_error": null
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
