@@ -384,8 +384,10 @@
    "source": "X _Wam_jp 出演告知（引用・チケット https://livepocket.jp/e/ulb1s）",
    "notes": "確度根拠: 監視Funkot DJ Wam VB(_Wam_jp) が「Funkot他🇮🇩ジャンルでやっていきます」と告知。アニメ×Bass Music の一般イベントで Funkot が中心かは不明。2027/04/24(土) 14:00-21:00、前売¥4,000/学割¥3,000。本人枠時刻は未公表。",
    "status": "tentative",
-   "sync_state": "pending",
-   "last_sync_error": null
+   "sync_state": "synced",
+   "last_sync_error": null,
+   "google_event_id": "a4l233o0b8bns6mnf2tf6p4mgo",
+   "last_synced_at": "2026-12-12T12:12:00+09:00"
   },
   {
    "id": "concentration-another-dimension-2027-01-23",
@@ -397,8 +399,10 @@
    "source": "X totsumal RT（@dng_funky 告知・画像添付）",
    "notes": "確度根拠: 監視Funkot主催 totsumal が出演（出演: ankokushinwa/bmi36/DAI-NAGON/Othermoon/sa2e/totsumal）。『様々なサンプリングダンスミュージック』のパーティで Funkot 明記なし。告知文は 2026/01/23(土) と書かれているが土曜は 2027/01/23 のため 2027 年と判断（要確認）。1000yen/no drink or 2000yen/2 drink。本人枠時刻は未公表。",
    "status": "tentative",
-   "sync_state": "pending",
-   "last_sync_error": null
+   "sync_state": "synced",
+   "last_sync_error": null,
+   "google_event_id": "2og5afs8hvrgh6vosftgqnjap8",
+   "last_synced_at": "2026-12-12T12:12:00+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
