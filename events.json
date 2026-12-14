@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "updated_at": "2026-12-14T12:10:00+09:00",
+  "updated_at": "2026-12-14T12:12:00+09:00",
   "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
   "events": [
     {
@@ -414,9 +414,10 @@
       "source": "X yryrfnmyi 本人告知＋フライヤー画像",
       "notes": "確度根拠: フライヤーのジャンル列挙に FUNKOT が含まれる（POPS, GAME, HOUSE, TRANCE, HARDCORE, FUNKOT and \"VARIOUS\" good music）が中心かは不明。監視DJ さえ一（yryrfnmyi、ファンコット軸）のひとりDJイベント。WEDNESDAY 23 DEC、OPEN 19:00 END 23:00、ENTRY ¥1,000、Hosted by ST。2026-12-23 は水曜のため 2026 年と判断。",
       "status": "tentative",
-      "sync_state": "pending",
-      "google_event_id": null,
-      "last_sync_error": null
+      "sync_state": "synced",
+      "google_event_id": "n3briq933i8ifjtt8qfm8kvpg8",
+      "last_sync_error": null,
+      "last_synced_at": "2026-12-14T12:12:00+09:00"
     },
     {
       "id": "another-dimension-bounenkai-2026-12-26",
@@ -428,9 +429,10 @@
       "source": "X totsumal RT（@rockichi_Uw 告知・フライヤー画像確認）",
       "notes": "確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2,000(2drink込)。本人枠時刻は未公表。totsumal の RT https://x.com/totsumal/status/2132063513564922039",
       "status": "tentative",
-      "sync_state": "pending",
-      "google_event_id": null,
-      "last_sync_error": null
+      "sync_state": "synced",
+      "google_event_id": "2huqrhjqn52mdaqrrp890k27ss",
+      "last_sync_error": null,
+      "last_synced_at": "2026-12-14T12:12:00+09:00"
     }
   ],
   "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
