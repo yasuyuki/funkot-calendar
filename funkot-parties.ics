@@ -212,6 +212,17 @@ DESCRIPTION:確度根拠: 「Funkot Party」明記。¥2000(w1D)。DJ nuxyotauru
 URL:https://x.com/nuxyotaurus/status/2128468250862477685
 END:VEVENT
 BEGIN:VEVENT
+UID:s4h-detour-2026-12-23@funkot-parties.yasuyuki
+DTSTAMP:20261214T031000Z
+DTSTART;TZID=Asia/Tokyo:20261223T190000
+DTEND;TZID=Asia/Tokyo:20261223T230000
+SUMMARY:【Funkot?】S4H（さえ一 1人会）
+LOCATION:Bar DeTour（渋谷区鶯谷町8-8 B1）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: フライヤーのジャンル列挙に FUNKOT が含まれる（POPS\, GAME\, HOUSE\, TRANCE\, HARDCORE\, FUNKOT and "VARIOUS" good music）が中心かは不明。監視DJ さえ一（yryrfnmyi、ファンコット軸）のひとりDJイベント。WEDNESDAY 23 DEC、OPEN 19:00 END 23:00、ENTRY ¥1\,000、Hosted by ST。2026-12-23 は水曜のため 2026 年と判断。\nhttps://x.com/yryrfnmyi/status/2132059548936720893\nsource: X yryrfnmyi 本人告知＋フライヤー画像
+URL:https://x.com/yryrfnmyi/status/2132059548936720893
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:uchiage-funkot-2026-12-26@funkot-parties.yasuyuki
 DTSTAMP:20261023T091541Z
 DTSTART;TZID=Asia/Tokyo:20261226T133000
@@ -220,6 +231,17 @@ SUMMARY:うちあげふぁんこっと
 LOCATION:Versatile 丸亀（香川県丸亀市通町16）
 DESCRIPTION:ファンコットオンリー。DOOR FREE。TT: 13:30 nkio / 14:15 ぽんず / 15:00 緋夜 / 15:45 みーとくん / 16:30 G4nKo / 17:15 岡野神夜 / 18:00 CLOSE\nhttps://x.com/milfiiyu/status/2110694443041091792\nsource: X @milfiiyu (RT jamojisan1428・funkot_info・_Wam_jp) / flyer
 URL:https://x.com/milfiiyu/status/2110694443041091792
+END:VEVENT
+BEGIN:VEVENT
+UID:another-dimension-bounenkai-2026-12-26@funkot-parties.yasuyuki
+DTSTAMP:20261214T031000Z
+DTSTART;TZID=Asia/Tokyo:20261226T160000
+DTEND;TZID=Asia/Tokyo:20261226T220000
+SUMMARY:【Funkot?】Another Dimension 大忘年会2026（totsumal 出演）
+LOCATION:渋谷 Another Dimension
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2\,000(2drink込)。本人枠時刻は未公表。totsumal の RT https://x.com/totsumal/status/2132063513564922039\nhttps://x.com/rockichi_Uw/status/2131979945853522228\nsource: X totsumal RT（@rockichi_Uw 告知・フライヤー画像確認）
+URL:https://x.com/rockichi_Uw/status/2131979945853522228
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:enak-angel-2026-12-27@funkot-parties.yasuyuki
