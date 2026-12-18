@@ -251,10 +251,10 @@
    "source": "kokuchune（nuxyotaurus）/ X @nuxyotaurus 2113239638047699248（RT Richiter→jamojisan1428）",
    "notes": "大阪発のFunkotパーティー Enak Angel 第2回（初のリアル開催）。当日 2500円+1D600円、ADV予約で500円引き（12/27 13:00 まで）。Guest: Richiter, DJtagosaku（DDB-DJ™）/ VJ: SIDE-7 / Resident: るえ, nuxyotaurus, Donchan, TeNgusa。https://www.mememe.info/ | 2026-12-18 TT公開（nuxyotaurus、画像確認）: 14:00 nuxyotaurus / 15:00 Donchan / 16:00 DJtagosaku / 17:00 TeNgusa / 18:00 Richiter / 19:00 rue / 20:00 終了、VJ SIDE-7。https://x.com/nuxyotaurus/status/2133507516076327311",
    "status": "confirmed",
-   "sync_state": "pending",
+   "sync_state": "synced",
    "last_sync_error": null,
    "google_event_id": "kqe14jdru0u6k620k06mt8ui78",
-   "last_synced_at": "2026-10-23T12:12:00+09:00"
+   "last_synced_at": "2026-12-18T12:20:00+09:00"
   },
   {
    "id": "dousoukai-another-dimension-2026-10-30",
@@ -444,9 +444,10 @@
    "source": "X funkot_info RT @Nishimuraumiush 2133147278970175683（A-Button 年越し告知 2132823411449888854 を引用）/ akisz_ 引用・RT も同告知",
    "notes": "確度根拠: @Nishimuraumiush（マンヤオベガス）が「今年も大みそか、A-Buttonでマンヤオやファンコットその他流れる感じの年越しやります」と告知。ジャンル列挙にファンコットが含まれるが中心かは不明のため暫定。主催 A-Button 告知: 12月31日 16:00〜0:30あたりまで、オールスタンディング・キャッシュオン。終了は「0:30あたり」の告知どおり。会場住所は A-Button 公式サイト（a-button.jp）記載。https://x.com/Nishimuraumiush/status/2133147278970175683",
    "status": "tentative",
-   "sync_state": "pending",
-   "google_event_id": null,
-   "last_sync_error": null
+   "sync_state": "synced",
+   "google_event_id": "0itfgj2ul9clv2g43bgnaps840",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-18T12:20:00+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
