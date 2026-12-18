@@ -250,7 +250,7 @@ DTSTART;TZID=Asia/Tokyo:20261227T140000
 DTEND;TZID=Asia/Tokyo:20261227T200000
 SUMMARY:Enak Angel 2nd
 LOCATION:大阪 東梅田 MEMEME（お初天神通り）
-DESCRIPTION:大阪発のFunkotパーティー Enak Angel 第2回（初のリアル開催）。当日 2500円+1D600円、ADV予約で500円引き（12/27 13:00 まで）。Guest: Richiter\, DJtagosaku（DDB-DJ™）/ VJ: SIDE-7 / Resident: るえ\, nuxyotaurus\, Donchan\, TeNgusa。https://www.mememe.info/\nhttps://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf\nsource: kokuchune（nuxyotaurus）/ X @nuxyotaurus 2113239638047699248（RT Richiter→jamojisan1428）
+DESCRIPTION:大阪発のFunkotパーティー Enak Angel 第2回（初のリアル開催）。当日 2500円+1D600円、ADV予約で500円引き（12/27 13:00 まで）。Guest: Richiter\, DJtagosaku（DDB-DJ™）/ VJ: SIDE-7 / Resident: るえ\, nuxyotaurus\, Donchan\, TeNgusa。https://www.mememe.info/ | 2026-12-18 TT公開（nuxyotaurus、画像確認）: 14:00 nuxyotaurus / 15:00 Donchan / 16:00 DJtagosaku / 17:00 TeNgusa / 18:00 Richiter / 19:00 rue / 20:00 終了、VJ SIDE-7。https://x.com/nuxyotaurus/status/2133507516076327311\nhttps://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf\nsource: kokuchune（nuxyotaurus）/ X @nuxyotaurus 2113239638047699248（RT Richiter→jamojisan1428）
 URL:https://kokuchune.com/n/721a1349-3042-4328-8a37-a18255525dbf
 END:VEVENT
 BEGIN:VEVENT
@@ -272,6 +272,17 @@ SUMMARY:【Funkot?】カウントダウン秋葉原（わむわむ出演）
 LOCATION:IV AKIHABARA（東京都千代田区外神田6丁目15-15 高沢ビル B1F）
 DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ わむわむ(_Wam_jp)が一般のカウントダウンパーティに出演。本人告知は「Makinaやります」で Funkot 明記なし。フライヤーの ▲IV AKIHABARA(B1F) FLOOR 出演者一覧に Wam 掲載。2026/12/31(木)14:00〜28:00（=1/1 04:00）。ADV ¥2\,500+1D / DOOR ¥3\,000+1D / アフター23 ¥1\,500+1D。本人枠の時刻は未公表。主催告知 https://x.com/iv_akihabara/status/2129887176494309390 / 前売 http://livepocket.jp/e/pp5vu\nhttps://x.com/_Wam_jp/status/2129889063759188397\nsource: X _Wam_jp 出演告知（引用 @iv_akihabara フルラインナップ 2129887176494309390・フライヤー画像確認）
 URL:https://x.com/_Wam_jp/status/2129889063759188397
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:a-button-toshikoshi-2026-12-31@funkot-parties.yasuyuki
+DTSTAMP:20261218T031500Z
+DTSTART;TZID=Asia/Tokyo:20261231T160000
+DTEND;TZID=Asia/Tokyo:20270101T003000
+SUMMARY:【Funkot?】A-Button 年越しパーティー
+LOCATION:GAME BAR A-Button（東京都台東区台東1-13-9 第五光正ビル1階）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: @Nishimuraumiush（マンヤオベガス）が「今年も大みそか、A-Buttonでマンヤオやファンコットその他流れる感じの年越しやります」と告知。ジャンル列挙にファンコットが含まれるが中心かは不明のため暫定。主催 A-Button 告知: 12月31日 16:00〜0:30あたりまで、オールスタンディング・キャッシュオン。終了は「0:30あたり」の告知どおり。会場住所は A-Button 公式サイト（a-button.jp）記載。https://x.com/Nishimuraumiush/status/2133147278970175683\nhttps://x.com/a_button/status/2132823411449888854\nsource: X funkot_info RT @Nishimuraumiush 2133147278970175683（A-Button 年越し告知 2132823411449888854 を引用）/ akisz_ 引用・RT も同告知
+URL:https://x.com/a_button/status/2132823411449888854
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
