@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-12-21T12:06:56+09:00",
+ "updated_at": "2026-12-21T12:07:28+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -458,7 +458,10 @@
    "source": "X @sige1225【出演情報】＋フライヤー/TT画像（12/19 告知 2134290097399124259）",
    "notes": "確度根拠: Funkot 明記なし（Chiptune総合パーティー）。監視中の Funkot DJ/主催 sige（@sige1225、BAYANGAN OBAT）が出演するため暫定。19:00 OPEN、sige 出演枠 21:10〜。CLOSE 未定（終日扱い）。¥1,000+1D。CREW ADOL/sige/Bun/applesorce/hosotake、ゲスト hizmi/もちうめ。",
    "status": "tentative",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "j43j4bqjm59ltutjt9f8cgv418",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-21T12:07:28+09:00"
   },
   {
    "id": "sigetan-2026-12-25",
@@ -470,7 +473,10 @@
    "source": "X @sige1225 告知＋フライヤー/TT画像",
    "notes": "確度根拠: Funkot 明記なし（バースデーパーティー）。監視中の Funkot DJ/主催 sige（@sige1225）が主催・出演するため暫定。sige 出演枠 19:00〜19:30、Steller Bits(sige & Bun) 22:10〜22:50（chiptune B2B）。各DJの内容告知にファンコットの記載なし（ラッセンらしさ/ドパWIDE/セミナーコア/chiptune 等）。¥1,000+1D。出演 sige/Steller Bits/翔太郎/NyangTang/jt/Coggie。",
    "status": "tentative",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "065eb4g5suif143c798lobiovk",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-21T12:07:28+09:00"
   },
   {
    "id": "gebo-2026-12-29",
@@ -482,7 +488,10 @@
    "source": "X @sige1225【出演情報】＋出演情報画像（フライヤー）",
    "notes": "確度根拠: Funkot 明記なし（ゲームミュージック DJ パーティー・B2B大会）。監視中の Funkot DJ/主催 sige（@sige1225）が出演するため暫定。sige 本人の表記は「ゲーム🤼B2B」。14:00〜22:00。チャージ ¥1,000+1D。sige の出演枠時刻は未公表。",
    "status": "tentative",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "bjrh1r91bp1g3ucrr68bfe0i4o",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-21T12:07:28+09:00"
   },
   {
    "id": "waritte-yoshi-2-2027-01-11",
@@ -493,7 +502,10 @@
    "source": "X @sige1225【出演情報】＋ sige RT @shotaro_P1 の告知画像（2ちゃんねる風）",
    "notes": "確度根拠: Funkot 明記なし（古のインターネットソング DJ イベント）。監視中の Funkot DJ/主催 sige（@sige1225）が出演するため暫定。2027/01/11(月祝) 16:00〜、CLOSE 未定（終日扱い）。¥1,000+1D。DJ もちこ/mocha/ふじみ/桔★梗/sige、VJ ヌードル亭Min吉。sige の出演枠時刻は未公表。",
    "status": "tentative",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "6i4eifjestttki8ndpmv871ve8",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-21T12:07:28+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
