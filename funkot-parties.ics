@@ -212,6 +212,16 @@ DESCRIPTION:確度根拠: 「Funkot Party」明記。¥2000(w1D)。DJ nuxyotauru
 URL:https://x.com/nuxyotaurus/status/2128468250862477685
 END:VEVENT
 BEGIN:VEVENT
+UID:mmchiptune-track18-2026-12-22@funkot-parties.yasuyuki
+DTSTAMP:20261221T030656Z
+DTSTART;TZID=Asia/Tokyo:20261222T190000
+SUMMARY:【Funkot?】MaximuM Chiptune! Track.18（sige 出演）
+LOCATION:高円寺yakusyu（東京都杉並区高円寺北3丁目1-14 山本ビル2F）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: Funkot 明記なし（Chiptune総合パーティー）。監視中の Funkot DJ/主催 sige（@sige1225、BAYANGAN OBAT）が出演するため暫定。19:00 OPEN、sige 出演枠 21:10〜。CLOSE 未定（終日扱い）。¥1\,000+1D。CREW ADOL/sige/Bun/applesorce/hosotake、ゲスト hizmi/もちうめ。\nhttps://x.com/sige1225/status/2133942130880225713\nsource: X @sige1225【出演情報】＋フライヤー/TT画像（12/19 告知 2134290097399124259）
+URL:https://x.com/sige1225/status/2133942130880225713
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:s4h-detour-2026-12-23@funkot-parties.yasuyuki
 DTSTAMP:20261214T031000Z
 DTSTART;TZID=Asia/Tokyo:20261223T190000
@@ -220,6 +230,17 @@ SUMMARY:【Funkot?】S4H（さえ一 1人会）
 LOCATION:Bar DeTour（渋谷区鶯谷町8-8 B1）
 DESCRIPTION:確度: tentative（未確定）\n確度根拠: フライヤーのジャンル列挙に FUNKOT が含まれる（POPS\, GAME\, HOUSE\, TRANCE\, HARDCORE\, FUNKOT and "VARIOUS" good music）が中心かは不明。監視DJ さえ一（yryrfnmyi、ファンコット軸）のひとりDJイベント。WEDNESDAY 23 DEC、OPEN 19:00 END 23:00、ENTRY ¥1\,000、Hosted by ST。2026-12-23 は水曜のため 2026 年と判断。\nhttps://x.com/yryrfnmyi/status/2132059548936720893\nsource: X yryrfnmyi 本人告知＋フライヤー画像
 URL:https://x.com/yryrfnmyi/status/2132059548936720893
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:sigetan-2026-12-25@funkot-parties.yasuyuki
+DTSTAMP:20261221T030656Z
+DTSTART;TZID=Asia/Tokyo:20261225T190000
+DTEND;TZID=Asia/Tokyo:20261225T230000
+SUMMARY:【Funkot?】しげたん（sige バースデーパーティー）
+LOCATION:高円寺yakusyu（東京都杉並区高円寺北3丁目1-14 山本ビル2F）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: Funkot 明記なし（バースデーパーティー）。監視中の Funkot DJ/主催 sige（@sige1225）が主催・出演するため暫定。sige 出演枠 19:00〜19:30、Steller Bits(sige & Bun) 22:10〜22:50（chiptune B2B）。各DJの内容告知にファンコットの記載なし（ラッセンらしさ/ドパWIDE/セミナーコア/chiptune 等）。¥1\,000+1D。出演 sige/Steller Bits/翔太郎/NyangTang/jt/Coggie。\nhttps://x.com/sige1225/status/2133551808471871639\nsource: X @sige1225 告知＋フライヤー/TT画像
+URL:https://x.com/sige1225/status/2133551808471871639
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
@@ -264,6 +285,17 @@ DESCRIPTION:確度根拠: 「Funkot Party」明記。次回12/28(月)開催、�
 URL:https://x.com/ponhayate_vrc/status/2127970109256040876
 END:VEVENT
 BEGIN:VEVENT
+UID:gebo-2026-12-29@funkot-parties.yasuyuki
+DTSTAMP:20261221T030656Z
+DTSTART;TZID=Asia/Tokyo:20261229T140000
+DTEND;TZID=Asia/Tokyo:20261229T220000
+SUMMARY:【Funkot?】ゲーマー達の大忘年会2026（sige 出演）
+LOCATION:ASAGAYA DRIFT（杉並区阿佐谷南3-38-30 清水ビル3F）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: Funkot 明記なし（ゲームミュージック DJ パーティー・B2B大会）。監視中の Funkot DJ/主催 sige（@sige1225）が出演するため暫定。sige 本人の表記は「ゲーム🤼B2B」。14:00〜22:00。チャージ ¥1\,000+1D。sige の出演枠時刻は未公表。\nhttps://x.com/sige1225/status/2133942130880225713\nsource: X @sige1225【出演情報】＋出演情報画像（フライヤー）
+URL:https://x.com/sige1225/status/2133942130880225713
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:countdown-akihabara-2026-12-31@funkot-parties.yasuyuki
 DTSTAMP:20261208T033500Z
 DTSTART;TZID=Asia/Tokyo:20261231T140000
@@ -294,6 +326,16 @@ SUMMARY:BAYANGAN OBAT（FUNKOT オンリー・新春）
 LOCATION:高円寺yakusyu
 DESCRIPTION:funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。\nhttps://x.com/sige1225/status/2121208835151159765\nsource: X @sige1225 (RT jamojisan1428)
 URL:https://x.com/sige1225/status/2121208835151159765
+END:VEVENT
+BEGIN:VEVENT
+UID:waritte-yoshi-2-2027-01-11@funkot-parties.yasuyuki
+DTSTAMP:20261221T030656Z
+DTSTART;TZID=Asia/Tokyo:20270111T160000
+SUMMARY:【Funkot?】割ってよし 2スレ目（sige 出演）
+LOCATION:高円寺yakusyu（東京都杉並区高円寺北3丁目1-14 山本ビル2F）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: Funkot 明記なし（古のインターネットソング DJ イベント）。監視中の Funkot DJ/主催 sige（@sige1225）が出演するため暫定。2027/01/11(月祝) 16:00〜、CLOSE 未定（終日扱い）。¥1\,000+1D。DJ もちこ/mocha/ふじみ/桔★梗/sige、VJ ヌードル亭Min吉。sige の出演枠時刻は未公表。\nhttps://x.com/sige1225/status/2133942130880225713\nsource: X @sige1225【出演情報】＋ sige RT @shotaro_P1 の告知画像（2ちゃんねる風）
+URL:https://x.com/sige1225/status/2133942130880225713
+STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:concentration-another-dimension-2027-01-23@funkot-parties.yasuyuki
