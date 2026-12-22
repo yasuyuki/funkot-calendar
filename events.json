@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-12-22T12:07:04+09:00",
+ "updated_at": "2026-12-22T12:07:57+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -295,10 +295,10 @@
    "source": "X @sige1225 (RT jamojisan1428)",
    "notes": "funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。 | 2026-12-22 TT公開（waku__、funkot_info RT、画像確認）: 15:00-16:20 WAKU / 16:20-17:50 kaikun / 17:50-19:20 Shun (NRC/Dugem Bayangan) / 19:20-20:40 sige。https://x.com/waku__/status/2134488941621579969",
    "status": "confirmed",
-   "sync_state": "pending",
+   "sync_state": "synced",
    "google_event_id": "jgpshr8c0op1dmmbt2g6i08oh0",
    "last_sync_error": null,
-   "last_synced_at": "2026-11-27T08:29:43+09:00"
+   "last_synced_at": "2026-12-22T12:07:57+09:00"
   },
   {
    "id": "clickers-delight-2026-11-28",
@@ -339,9 +339,10 @@
    "source": "X funkot_info RT of @ponhayate_vrc",
    "notes": "確度根拠: 「Funkot Party」明記。次回12/28(月)開催、続報待ち。時刻未定。 | 2026-12-22 TT公開（ponhayate_vrc、画像確認）: 21:00 ponhayate / 22:00 mi_mii_miii / 23:00 ナツサギ / 24:00 Donchan / 25:00 close。終日表示から時刻ありに更新。https://x.com/ponhayate_vrc/status/2134943428194808078",
    "status": "confirmed",
-   "sync_state": "pending",
+   "sync_state": "synced",
    "google_event_id": "6men9mk8sqq9heoc331sju97sg",
-   "last_sync_error": null
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-22T12:07:57+09:00"
   },
   {
    "id": "sinapsis-2027-01-30",
@@ -413,10 +414,10 @@
    "source": "X yryrfnmyi 本人告知＋フライヤー画像",
    "notes": "確度根拠: フライヤーのジャンル列挙に FUNKOT が含まれる（POPS, GAME, HOUSE, TRANCE, HARDCORE, FUNKOT and \"VARIOUS\" good music）が中心かは不明。監視DJ さえ一（yryrfnmyi、ファンコット軸）のひとりDJイベント。WEDNESDAY 23 DEC、OPEN 19:00 END 23:00、ENTRY ¥1,000、Hosted by ST。2026-12-23 は水曜のため 2026 年と判断。 | 2026-12-22 さえ一本人: 「ファンコットかけるだけでも4時間やれちゃうんですが、普段聴く専のトランスやハードコアなんかにも焦点を当てながら徐々にテンションとテンポを上げていきたい」。Funkot はかけるが中心とは明言していないため暫定を維持。添付フライヤーは既確認と同一内容。https://x.com/yryrfnmyi/status/2135197936539816296",
    "status": "tentative",
-   "sync_state": "pending",
+   "sync_state": "synced",
    "google_event_id": "n3briq933i8ifjtt8qfm8kvpg8",
    "last_sync_error": null,
-   "last_synced_at": "2026-12-14T12:12:00+09:00"
+   "last_synced_at": "2026-12-22T12:07:57+09:00"
   },
   {
    "id": "another-dimension-bounenkai-2026-12-26",
@@ -516,8 +517,10 @@
    "source": "X funkot_info RT of @ryu_hachi",
    "notes": "確度根拠: 出演者 @ryu_hachi が「nao_11さんとHOUSE BEAT CREWとして #Funkot のB2Bで出演します」と告知。Funkot の B2B セットが明記されているため確定。イベント自体はフライヤー表記「ALLGENRE based on HIPHOP」の年末の全組バックトゥバック回。2026.12.26 Sat 17:00-23:00、Entrance ¥1,000（投稿本文は charge:1000円）。出演: ケミカル兄弟 [DJフマキラー & Aki a.k.a SolidSeeker] / GOZARE CREW [Shinya & Coro] / HOUSE BEAT CREW [りゅっぱち & nao_11] / たかり屋さん [4thgladee & 橋土井澤璃] / 仕不人 [hnm & mkn2] / Vibes Coders [KAZZONE & semaito] / 大丈夫音楽 [DOC MANJU & TRIPPY]。HOUSE BEAT CREW の枠時刻は未公表。",
    "status": "confirmed",
-   "sync_state": "pending",
-   "last_sync_error": null
+   "sync_state": "synced",
+   "last_sync_error": null,
+   "google_event_id": "sm47bagjnpqsh64dcaic3ojamc",
+   "last_synced_at": "2026-12-22T12:07:57+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
