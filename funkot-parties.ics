@@ -228,7 +228,7 @@ DTSTART;TZID=Asia/Tokyo:20261223T190000
 DTEND;TZID=Asia/Tokyo:20261223T230000
 SUMMARY:【Funkot?】S4H（さえ一 1人会）
 LOCATION:Bar DeTour（渋谷区鶯谷町8-8 B1）
-DESCRIPTION:確度: tentative（未確定）\n確度根拠: フライヤーのジャンル列挙に FUNKOT が含まれる（POPS\, GAME\, HOUSE\, TRANCE\, HARDCORE\, FUNKOT and "VARIOUS" good music）が中心かは不明。監視DJ さえ一（yryrfnmyi、ファンコット軸）のひとりDJイベント。WEDNESDAY 23 DEC、OPEN 19:00 END 23:00、ENTRY ¥1\,000、Hosted by ST。2026-12-23 は水曜のため 2026 年と判断。\nhttps://x.com/yryrfnmyi/status/2132059548936720893\nsource: X yryrfnmyi 本人告知＋フライヤー画像
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: フライヤーのジャンル列挙に FUNKOT が含まれる（POPS\, GAME\, HOUSE\, TRANCE\, HARDCORE\, FUNKOT and "VARIOUS" good music）が中心かは不明。監視DJ さえ一（yryrfnmyi、ファンコット軸）のひとりDJイベント。WEDNESDAY 23 DEC、OPEN 19:00 END 23:00、ENTRY ¥1\,000、Hosted by ST。2026-12-23 は水曜のため 2026 年と判断。 | 2026-12-22 さえ一本人: 「ファンコットかけるだけでも4時間やれちゃうんですが、普段聴く専のトランスやハードコアなんかにも焦点を当てながら徐々にテンションとテンポを上げていきたい」。Funkot はかけるが中心とは明言していないため暫定を維持。添付フライヤーは既確認と同一内容。https://x.com/yryrfnmyi/status/2135197936539816296\nhttps://x.com/yryrfnmyi/status/2132059548936720893\nsource: X yryrfnmyi 本人告知＋フライヤー画像
 URL:https://x.com/yryrfnmyi/status/2132059548936720893
 STATUS:TENTATIVE
 END:VEVENT
@@ -265,6 +265,16 @@ URL:https://x.com/rockichi_Uw/status/2131979945853522228
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:mazai-in-god-2026-12-26@funkot-parties.yasuyuki
+DTSTAMP:20261222T030704Z
+DTSTART;TZID=Asia/Tokyo:20261226T170000
+DTEND;TZID=Asia/Tokyo:20261226T230000
+SUMMARY:MAZAI in GOD!
+LOCATION:Organ bar（東京都渋谷区宇田川町4-9 くれたけビル3階）
+DESCRIPTION:確度根拠: 出演者 @ryu_hachi が「nao_11さんとHOUSE BEAT CREWとして #Funkot のB2Bで出演します」と告知。Funkot の B2B セットが明記されているため確定。イベント自体はフライヤー表記「ALLGENRE based on HIPHOP」の年末の全組バックトゥバック回。2026.12.26 Sat 17:00-23:00、Entrance ¥1\,000（投稿本文は charge:1000円）。出演: ケミカル兄弟 [DJフマキラー & Aki a.k.a SolidSeeker] / GOZARE CREW [Shinya & Coro] / HOUSE BEAT CREW [りゅっぱち & nao_11] / たかり屋さん [4thgladee & 橋土井澤璃] / 仕不人 [hnm & mkn2] / Vibes Coders [KAZZONE & semaito] / 大丈夫音楽 [DOC MANJU & TRIPPY]。HOUSE BEAT CREW の枠時刻は未公表。\nhttps://x.com/ryu_hachi/status/2135161528089448685\nsource: X funkot_info RT of @ryu_hachi
+URL:https://x.com/ryu_hachi/status/2135161528089448685
+END:VEVENT
+BEGIN:VEVENT
 UID:enak-angel-2026-12-27@funkot-parties.yasuyuki
 DTSTAMP:20261023T091541Z
 DTSTART;TZID=Asia/Tokyo:20261227T140000
@@ -277,11 +287,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:enak-banger-vrc-2026-12-28@funkot-parties.yasuyuki
 DTSTAMP:20261030T030800Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;TZID=Asia/Tokyo:20261228T210000
+DTEND;TZID=Asia/Tokyo:20261229T010000
 SUMMARY:Funkot Party ENAK BANGER（VRChat）
 LOCATION:VRChat（VRC Group https://vrc.group/ENAKBG.1988）
-DESCRIPTION:確度根拠: 「Funkot Party」明記。次回12/28(月)開催、続報待ち。時刻未定。\nhttps://x.com/ponhayate_vrc/status/2127970109256040876\nsource: X funkot_info RT of @ponhayate_vrc
+DESCRIPTION:確度根拠: 「Funkot Party」明記。次回12/28(月)開催、続報待ち。時刻未定。 | 2026-12-22 TT公開（ponhayate_vrc、画像確認）: 21:00 ponhayate / 22:00 mi_mii_miii / 23:00 ナツサギ / 24:00 Donchan / 25:00 close。終日表示から時刻ありに更新。https://x.com/ponhayate_vrc/status/2134943428194808078\nhttps://x.com/ponhayate_vrc/status/2127970109256040876\nsource: X funkot_info RT of @ponhayate_vrc
 URL:https://x.com/ponhayate_vrc/status/2127970109256040876
 END:VEVENT
 BEGIN:VEVENT
@@ -324,7 +334,7 @@ DTSTART;TZID=Asia/Tokyo:20270110T150000
 DTEND;TZID=Asia/Tokyo:20270110T204000
 SUMMARY:BAYANGAN OBAT（FUNKOT オンリー・新春）
 LOCATION:高円寺yakusyu
-DESCRIPTION:funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。\nhttps://x.com/sige1225/status/2121208835151159765\nsource: X @sige1225 (RT jamojisan1428)
+DESCRIPTION:funkotオンリーイベント明記。¥1500+1Dオーダー。出演 sige / WAKU、ゲスト kaikun・Shun(NRC/Dugem Bayangan)。新春スペシャル：ゲスト90分・レギュラー80分。 | 2026-12-22 TT公開（waku__、funkot_info RT、画像確認）: 15:00-16:20 WAKU / 16:20-17:50 kaikun / 17:50-19:20 Shun (NRC/Dugem Bayangan) / 19:20-20:40 sige。https://x.com/waku__/status/2134488941621579969\nhttps://x.com/sige1225/status/2121208835151159765\nsource: X @sige1225 (RT jamojisan1428)
 URL:https://x.com/sige1225/status/2121208835151159765
 END:VEVENT
 BEGIN:VEVENT
