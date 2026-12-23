@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-12-22T12:07:57+09:00",
+ "updated_at": "2026-12-23T12:06:39+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -367,9 +367,9 @@
    "end": "2027-01-01T04:00:00+09:00",
    "url": "https://x.com/_Wam_jp/status/2129889063759188397",
    "source": "X _Wam_jp 出演告知（引用 @iv_akihabara フルラインナップ 2129887176494309390・フライヤー画像確認）",
-   "notes": "確度根拠: 監視Funkot DJ わむわむ(_Wam_jp)が一般のカウントダウンパーティに出演。本人告知は「Makinaやります」で Funkot 明記なし。フライヤーの ▲IV AKIHABARA(B1F) FLOOR 出演者一覧に Wam 掲載。2026/12/31(木)14:00〜28:00（=1/1 04:00）。ADV ¥2,500+1D / DOOR ¥3,000+1D / アフター23 ¥1,500+1D。本人枠の時刻は未公表。主催告知 https://x.com/iv_akihabara/status/2129887176494309390 / 前売 http://livepocket.jp/e/pp5vu",
+   "notes": "確度根拠: 監視Funkot DJ わむわむ(_Wam_jp)が一般のカウントダウンパーティに出演。本人告知は「Makinaやります」で Funkot 明記なし。フライヤーの ▲IV AKIHABARA(B1F) FLOOR 出演者一覧に Wam 掲載。2026/12/31(木)14:00〜28:00（=1/1 04:00）。ADV ¥2,500+1D / DOOR ¥3,000+1D / アフター23 ¥1,500+1D。2026-12-23: 主催の TT 発表（_Wam_jp RT、TT画像確認）で WamVB は IV AKIHABARA FLOOR(B1F) 16:05〜。TT: https://x.com/iv_akihabara/status/2135331337699787047。主催告知 https://x.com/iv_akihabara/status/2129887176494309390 / 前売 http://livepocket.jp/e/pp5vu",
    "status": "tentative",
-   "sync_state": "synced",
+   "sync_state": "pending",
    "google_event_id": "ucvtaclb4rc03m4lja2l300t3o",
    "last_sync_error": null,
    "last_synced_at": "2026-12-08T12:40:00+09:00"
