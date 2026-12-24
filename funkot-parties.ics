@@ -233,6 +233,17 @@ URL:https://x.com/yryrfnmyi/status/2132059548936720893
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:snaptrip-christmas-party-2026-12-24@funkot-parties.yasuyuki
+DTSTAMP:20261224T031500Z
+DTSTART;TZID=Asia/Tokyo:20261224T200000
+DTEND;TZID=Asia/Tokyo:20261225T012000
+SUMMARY:【Funkot?】snaptrip Christmas Party（VRChat）
+LOCATION:VRChat（snaptrip）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: フライヤーに Funkot 表記はないが、TT に Funkot パーティーの DJ（Donchan・TeNgusa＝Enak Angel 主催/レジデント、ponhayate＝ENAK BANGER 主催）が複数出演し、投稿は #Funkot 付きの年末スケジュール。Funkot DJ が複数出るイベントとして暫定。TT: 20:00 Donchan / 20:40 ponhayate / 21:20 M4S4MuN3 / 22:00 Giichi / 22:40 Sensei / 23:20 ChinoChaso / 24:00 TeNgusa / 24:40 MiuHinata、25:20 まで（friend+）。sundome942 本人の出演枠は TT に記載なし。\nhttps://x.com/sundome942/status/2135325729474977821\nsource: X funkot_info RT of @sundome942（年末DJスケジュール、画像3枚）
+URL:https://x.com/sundome942/status/2135325729474977821
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:sigetan-2026-12-25@funkot-parties.yasuyuki
 DTSTAMP:20261221T030656Z
 DTSTART;TZID=Asia/Tokyo:20261225T190000
