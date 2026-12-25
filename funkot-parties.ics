@@ -271,7 +271,7 @@ DTSTART;TZID=Asia/Tokyo:20261226T160000
 DTEND;TZID=Asia/Tokyo:20261226T220000
 SUMMARY:【Funkot?】Another Dimension 大忘年会2026（totsumal 出演）
 LOCATION:渋谷 Another Dimension
-DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2\,000(2drink込)。本人枠時刻は未公表。totsumal の RT https://x.com/totsumal/status/2132063513564922039\nhttps://x.com/rockichi_Uw/status/2131979945853522228\nsource: X totsumal RT（@rockichi_Uw 告知・フライヤー画像確認）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2\,000(2drink込)。2026-12-25: TT 公開（totsumal RT、TT画像確認）で totsumal 枠 20:30〜21:10。TT: https://x.com/rockichi_Uw/status/2135965106400014640。totsumal の RT https://x.com/totsumal/status/2132063513564922039\nhttps://x.com/rockichi_Uw/status/2131979945853522228\nsource: X totsumal RT（@rockichi_Uw 告知・フライヤー画像確認）
 URL:https://x.com/rockichi_Uw/status/2131979945853522228
 STATUS:TENTATIVE
 END:VEVENT
@@ -337,6 +337,16 @@ LOCATION:GAME BAR A-Button（東京都台東区台東1-13-9 第五光正ビル1�
 DESCRIPTION:確度: tentative（未確定）\n確度根拠: @Nishimuraumiush（マンヤオベガス）が「今年も大みそか、A-Buttonでマンヤオやファンコットその他流れる感じの年越しやります」と告知。ジャンル列挙にファンコットが含まれるが中心かは不明のため暫定。主催 A-Button 告知: 12月31日 16:00〜0:30あたりまで、オールスタンディング・キャッシュオン。終了は「0:30あたり」の告知どおり。会場住所は A-Button 公式サイト（a-button.jp）記載。https://x.com/Nishimuraumiush/status/2133147278970175683\nhttps://x.com/a_button/status/2132823411449888854\nsource: X funkot_info RT @Nishimuraumiush 2133147278970175683（A-Button 年越し告知 2132823411449888854 を引用）/ akisz_ 引用・RT も同告知
 URL:https://x.com/a_button/status/2132823411449888854
 STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:enak-friday-2027-01-08@funkot-parties.yasuyuki
+DTSTAMP:20261225T030319Z
+DTSTART;TZID=Asia/Tokyo:20270108T190000
+DTEND;TZID=Asia/Tokyo:20270108T230000
+SUMMARY:ENAK FRIDAY
+LOCATION:渋谷 Another Dimension
+DESCRIPTION:確度根拠: フライヤーに「This is Funkot Party…」、本文に「床上中さん&N4OKIによる間違いないFUNKOT」と明記。2027.01.08(Fri) 19:00-23:00、Charge 2000yen/2d。DJs: 床上中\, YOHEI KOYAMA (Budots Set)\, N4OKI\, DAI-NAGON\, totsumal。\nhttps://x.com/totsumal/status/2136062079853605118\nsource: X @totsumal 告知（フライヤー画像確認）・jamojisan1428 RT
+URL:https://x.com/totsumal/status/2136062079853605118
 END:VEVENT
 BEGIN:VEVENT
 UID:bayanganobat-2027-01-10@funkot-parties.yasuyuki

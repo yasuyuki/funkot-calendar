@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-12-24T12:15:00+09:00",
+ "updated_at": "2026-12-25T12:03:19+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -427,9 +427,9 @@
    "end": "2026-12-26T22:00:00+09:00",
    "url": "https://x.com/rockichi_Uw/status/2131979945853522228",
    "source": "X totsumal RT（@rockichi_Uw 告知・フライヤー画像確認）",
-   "notes": "確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2,000(2drink込)。本人枠時刻は未公表。totsumal の RT https://x.com/totsumal/status/2132063513564922039",
+   "notes": "確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2,000(2drink込)。2026-12-25: TT 公開（totsumal RT、TT画像確認）で totsumal 枠 20:30〜21:10。TT: https://x.com/rockichi_Uw/status/2135965106400014640。totsumal の RT https://x.com/totsumal/status/2132063513564922039",
    "status": "tentative",
-   "sync_state": "synced",
+   "sync_state": "pending",
    "google_event_id": "2huqrhjqn52mdaqrrp890k27ss",
    "last_sync_error": null,
    "last_synced_at": "2026-12-14T12:12:00+09:00"
@@ -532,6 +532,21 @@
    "source": "X funkot_info RT of @sundome942（年末DJスケジュール、画像3枚）",
    "notes": "確度根拠: フライヤーに Funkot 表記はないが、TT に Funkot パーティーの DJ（Donchan・TeNgusa＝Enak Angel 主催/レジデント、ponhayate＝ENAK BANGER 主催）が複数出演し、投稿は #Funkot 付きの年末スケジュール。Funkot DJ が複数出るイベントとして暫定。TT: 20:00 Donchan / 20:40 ponhayate / 21:20 M4S4MuN3 / 22:00 Giichi / 22:40 Sensei / 23:20 ChinoChaso / 24:00 TeNgusa / 24:40 MiuHinata、25:20 まで（friend+）。sundome942 本人の出演枠は TT に記載なし。",
    "status": "tentative",
+   "sync_state": "synced",
+   "last_sync_error": null,
+   "google_event_id": "k8hfkjionmq6vfvg1jttd3scr8",
+   "last_synced_at": "2026-12-24T12:16:00+09:00"
+  },
+  {
+   "id": "enak-friday-2027-01-08",
+   "summary": "ENAK FRIDAY",
+   "location": "渋谷 Another Dimension",
+   "start": "2027-01-08T19:00:00+09:00",
+   "end": "2027-01-08T23:00:00+09:00",
+   "url": "https://x.com/totsumal/status/2136062079853605118",
+   "source": "X @totsumal 告知（フライヤー画像確認）・jamojisan1428 RT",
+   "notes": "確度根拠: フライヤーに「This is Funkot Party…」、本文に「床上中さん&N4OKIによる間違いないFUNKOT」と明記。2027.01.08(Fri) 19:00-23:00、Charge 2000yen/2d。DJs: 床上中, YOHEI KOYAMA (Budots Set), N4OKI, DAI-NAGON, totsumal。",
+   "status": "confirmed",
    "sync_state": "pending",
    "last_sync_error": null
   }
