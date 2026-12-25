@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-12-25T12:03:19+09:00",
+ "updated_at": "2026-12-25T12:03:46+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -429,10 +429,10 @@
    "source": "X totsumal RT（@rockichi_Uw 告知・フライヤー画像確認）",
    "notes": "確度根拠: 監視Funkot主催 totsumal が一般イベント（オールジャンル、Funkot 明記なし）に Guest DJ 出演。Guest DJ: PK / AkuaMarine (midnight incite) / totsumal (ENAK FRIDAY) / masachiko / トミー (MIX) / もちこ (≧>245) / Ogaryu。Organizer かどっちょ。Open/Close 16:00〜22:00、¥2,000(2drink込)。2026-12-25: TT 公開（totsumal RT、TT画像確認）で totsumal 枠 20:30〜21:10。TT: https://x.com/rockichi_Uw/status/2135965106400014640。totsumal の RT https://x.com/totsumal/status/2132063513564922039",
    "status": "tentative",
-   "sync_state": "pending",
+   "sync_state": "synced",
    "google_event_id": "2huqrhjqn52mdaqrrp890k27ss",
    "last_sync_error": null,
-   "last_synced_at": "2026-12-14T12:12:00+09:00"
+   "last_synced_at": "2026-12-25T12:03:46+09:00"
   },
   {
    "id": "a-button-toshikoshi-2026-12-31",
@@ -547,8 +547,10 @@
    "source": "X @totsumal 告知（フライヤー画像確認）・jamojisan1428 RT",
    "notes": "確度根拠: フライヤーに「This is Funkot Party…」、本文に「床上中さん&N4OKIによる間違いないFUNKOT」と明記。2027.01.08(Fri) 19:00-23:00、Charge 2000yen/2d。DJs: 床上中, YOHEI KOYAMA (Budots Set), N4OKI, DAI-NAGON, totsumal。",
    "status": "confirmed",
-   "sync_state": "pending",
-   "last_sync_error": null
+   "sync_state": "synced",
+   "last_sync_error": null,
+   "google_event_id": "2vplbufuff7ubnoqa821iq521s",
+   "last_synced_at": "2026-12-25T12:03:46+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
