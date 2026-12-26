@@ -339,6 +339,17 @@ URL:https://x.com/a_button/status/2132823411449888854
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:another-dimension-countdown-2026-12-31@funkot-parties.yasuyuki
+DTSTAMP:20261226T031200Z
+DTSTART;TZID=Asia/Tokyo:20261231T180000
+DTEND;TZID=Asia/Tokyo:20270101T000000
+SUMMARY:【Funkot?】COUNTDOWN 2026 TO 2027 Another Dimension（totsumal・さえ一 出演）
+LOCATION:渋谷 Another Dimension（渋谷区宇田川町11-6 渋谷宇多川KKビル8階）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal が、Funkot 明記のない一般カウントダウンパーティーに大納言との B2B で出演。フライヤー Regular Team に ENAK FRIDAY（VARIOUS HOUSE BEAT）、DAI-NAGON totsumal、さえ一 りゅっぱち など。Funkot 明記なし。2026/12/31 18:00-24:00、Charge Free。本人枠時刻は未公表。\nhttps://x.com/totsumal/status/2136411033556443567\nsource: X @totsumal（フライヤー画像確認。funkot_info・yryrfnmyi も RT）
+URL:https://x.com/totsumal/status/2136411033556443567
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:enak-friday-2027-01-08@funkot-parties.yasuyuki
 DTSTAMP:20261225T030319Z
 DTSTART;TZID=Asia/Tokyo:20270108T190000
