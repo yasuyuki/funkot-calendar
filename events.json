@@ -562,8 +562,10 @@
    "source": "X @totsumal（フライヤー画像確認。funkot_info・yryrfnmyi も RT）",
    "notes": "確度根拠: 監視Funkot主催 totsumal が、Funkot 明記のない一般カウントダウンパーティーに大納言との B2B で出演。フライヤー Regular Team に ENAK FRIDAY（VARIOUS HOUSE BEAT）、DAI-NAGON totsumal、さえ一 りゅっぱち など。Funkot 明記なし。2026/12/31 18:00-24:00、Charge Free。本人枠時刻は未公表。",
    "status": "tentative",
-   "sync_state": "pending",
-   "last_sync_error": null
+   "sync_state": "synced",
+   "last_sync_error": null,
+   "google_event_id": "26ac51h3a95atodjm73u4gnv74",
+   "last_synced_at": "2026-12-26T12:12:00+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
