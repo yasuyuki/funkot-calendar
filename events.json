@@ -1,7 +1,7 @@
 {
  "version": 1,
  "timezone": "Asia/Tokyo",
- "updated_at": "2026-12-26T12:12:00+09:00",
+ "updated_at": "2026-12-28T12:16:56+09:00",
  "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
  "events": [
   {
@@ -554,15 +554,15 @@
   },
   {
    "id": "another-dimension-countdown-2026-12-31",
-   "summary": "【Funkot?】COUNTDOWN 2026 TO 2027 Another Dimension（totsumal・さえ一 出演）",
+   "summary": "COUNTDOWN 2026 TO 2027 Another Dimension（totsumal・さえ一 出演）",
    "location": "渋谷 Another Dimension（渋谷区宇田川町11-6 渋谷宇多川KKビル8階）",
    "start": "2026-12-31T18:00:00+09:00",
    "end": "2027-01-01T00:00:00+09:00",
    "url": "https://x.com/totsumal/status/2136411033556443567",
    "source": "X @totsumal（フライヤー画像確認。funkot_info・yryrfnmyi も RT）",
-   "notes": "確度根拠: 監視Funkot主催 totsumal が、Funkot 明記のない一般カウントダウンパーティーに大納言との B2B で出演。フライヤー Regular Team に ENAK FRIDAY（VARIOUS HOUSE BEAT）、DAI-NAGON totsumal、さえ一 りゅっぱち など。Funkot 明記なし。2026/12/31 18:00-24:00、Charge Free。本人枠時刻は未公表。",
-   "status": "tentative",
-   "sync_state": "synced",
+   "notes": "確度根拠: 監視Funkot主催 totsumal が、Funkot 明記のない一般カウントダウンパーティーに大納言との B2B で出演。フライヤー Regular Team に ENAK FRIDAY（VARIOUS HOUSE BEAT）、DAI-NAGON totsumal、さえ一 りゅっぱち など。Funkot 明記なし。2026/12/31 18:00-24:00、Charge Free。本人枠時刻は未公表。 | 2026-12-28 確度変更: dng_funky「今年の大晦日は渋谷AnotherDimension様にてとつまるさんと #Funkot でB2B」、ryu_hachi「さえーくんと #Funkot のB2B」（totsumal・yryrfnmyi・sige1225 が RT）。さえ一本人も 12/31 渋谷 Another Dimension 年越し出演と告知。添付フライヤーは COUNTDOWN 2026 TO 2027 Another Dimension（Champion DELUXE）、2026/12/31 18:00-24:00、Charge Free で既掲載と同一。Funkot セット明記のため confirmed に上げ、【Funkot?】を外す。本人枠時刻は未公表。 https://x.com/dng_funky/status/2137162455633805552 https://x.com/ryu_hachi/status/2137152874358710337 https://x.com/yryrfnmyi/status/2137161553225142479",
+   "status": "confirmed",
+   "sync_state": "pending",
    "last_sync_error": null,
    "google_event_id": "26ac51h3a95atodjm73u4gnv74",
    "last_synced_at": "2026-12-26T12:12:00+09:00"
