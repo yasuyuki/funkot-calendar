@@ -369,6 +369,17 @@ DESCRIPTION:funkotオンリーイベント明記。¥1500+1Dオーダー。出�
 URL:https://x.com/sige1225/status/2121208835151159765
 END:VEVENT
 BEGIN:VEVENT
+UID:championz-deluxe-2027-01-11@funkot-parties.yasuyuki
+DTSTAMP:20261230T030520Z
+DTSTART;TZID=Asia/Tokyo:20270111T160000
+DTEND;TZID=Asia/Tokyo:20270111T220000
+SUMMARY:【Funkot?】ChampionZ DELUXE（totsumal 出演）
+LOCATION:渋谷 Another Dimension（渋谷区宇田川町11-6 渋谷宇多川KKビル8階）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal がフライヤーの出演欄に掲載。本文は「速いハウス！Trance！Hard House！」で Funkot 明記なしのため暫定。告知名は ChampionZ DELUXE、フライヤー表記は Champion DELUXE。2027/01/11 16:00-22:00、2000 Inc.2D。本人枠時刻は未公表。RT: https://x.com/totsumal/status/2137839034584199658\nhttps://x.com/Xeria_7/status/2137823707976663127\nsource: X totsumal RT（@Xeria_7 告知・フライヤー画像確認）
+URL:https://x.com/Xeria_7/status/2137823707976663127
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:waritte-yoshi-2-2027-01-11@funkot-parties.yasuyuki
 DTSTAMP:20261221T030656Z
 DTSTART;TZID=Asia/Tokyo:20270111T160000
@@ -399,6 +410,16 @@ LOCATION:IV AKIHABARA
 DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot DJ(_Wam_jp)が一般イベント(MAKINAパーティ)に出演、Funkot明記なし。Wam はActualセッションで出演、14:00〜20:00(主催告知)、2000円1ドリンク込み、SP guest EBIMAYO。会場 IV AKIHABARA（2026-12-08 確認: Wam が RT した @shirayukizarame 出演告知 2129410517567701296「┇@ IV AKIHABARA」）。\nhttps://x.com/_Wam_jp/status/2129206392171237554\nsource: X _Wam_jp (own post + RT of @melon3_)
 URL:https://x.com/_Wam_jp/status/2129206392171237554
 STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:enak-angel-2027-02-25@funkot-parties.yasuyuki
+DTSTAMP:20261230T030520Z
+DTSTART;TZID=Asia/Tokyo:20270225T210000
+DTEND;TZID=Asia/Tokyo:20270226T000000
+SUMMARY:Enak Angel
+LOCATION:VRChat（オンライン・グループ ENAK.6958）
+DESCRIPTION:確度根拠: フライヤーに #Funkot #EnakAngel。本文「次回はVRCで2月に開催」。フライヤーは 2/25(Thu) 21:00-24:00、VRChat、Join to DJ / Group+(ENAK.6958)。2027-02-25 は木曜なので 2027 年。TT: 21:00-22:00 TeNgusa / 22:00-23:00 Donchan / 23:00-24:00 rue。\nhttps://x.com/nuxyotaurus/status/2137510072976810257\nsource: X funkot_info RT（@nuxyotaurus 事後報告・次回フライヤー画像確認）
+URL:https://x.com/nuxyotaurus/status/2137510072976810257
 END:VEVENT
 BEGIN:VEVENT
 UID:xgeeks-vol7-2027-04-24@funkot-parties.yasuyuki
