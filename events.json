@@ -577,7 +577,10 @@
    "source": "X totsumal RT（@Xeria_7 告知・フライヤー画像確認）",
    "notes": "確度根拠: 監視Funkot主催 totsumal がフライヤーの出演欄に掲載。本文は「速いハウス！Trance！Hard House！」で Funkot 明記なしのため暫定。告知名は ChampionZ DELUXE、フライヤー表記は Champion DELUXE。2027/01/11 16:00-22:00、2000 Inc.2D。本人枠時刻は未公表。RT: https://x.com/totsumal/status/2137839034584199658",
    "status": "tentative",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "0nmg3hhfms19jie87pgmu3c5is",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-30T12:05:40+09:00"
   },
   {
    "id": "enak-angel-2027-02-25",
@@ -589,7 +592,10 @@
    "source": "X funkot_info RT（@nuxyotaurus 事後報告・次回フライヤー画像確認）",
    "notes": "確度根拠: フライヤーに #Funkot #EnakAngel。本文「次回はVRCで2月に開催」。フライヤーは 2/25(Thu) 21:00-24:00、VRChat、Join to DJ / Group+(ENAK.6958)。2027-02-25 は木曜なので 2027 年。TT: 21:00-22:00 TeNgusa / 22:00-23:00 Donchan / 23:00-24:00 rue。",
    "status": "confirmed",
-   "sync_state": "pending"
+   "sync_state": "synced",
+   "google_event_id": "klaqnlgtu2p76lve41vnuqlcug",
+   "last_sync_error": null,
+   "last_synced_at": "2026-12-30T12:05:40+09:00"
   }
  ],
  "google_calendar_id": "bcbeb006239562a96855eaca1bbc88a2294aa2bacc526f8f22c85ef865354763@group.calendar.google.com"
