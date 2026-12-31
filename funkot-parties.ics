@@ -349,6 +349,28 @@ DESCRIPTION:確度根拠: 監視Funkot主催 totsumal が、Funkot 明記のな�
 URL:https://x.com/totsumal/status/2136411033556443567
 END:VEVENT
 BEGIN:VEVENT
+UID:another-dimension-eigyo-shonichi-2027-01-04@funkot-parties.yasuyuki
+DTSTAMP:20261231T031156Z
+DTSTART;TZID=Asia/Tokyo:20270104T190000
+DTEND;TZID=Asia/Tokyo:20270104T220000
+SUMMARY:【Funkot?】Another Dimension 2027年営業日初日（totsumal 出演）
+LOCATION:渋谷 Another Dimension（渋谷区宇田川町11-6 渋谷宇多川KKビル8階）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal 本人が一般イベント（2027年営業日初日）への出演を告知。本文・フライヤーに Funkot 明記なしのため暫定。フライヤー: Another Dimension Presents 2027年営業日初日（月）、DJs issey / totsumal / YABO$HIKI-1 / 電卓ラヂオ / 吉田ジンミナミ、FOOD 新年ぼいやつ、19:00-22:00、2\,000-Inc.2D。本人枠時刻は未公表。\nhttps://x.com/totsumal/status/2138233750282744092\nsource: X totsumal 告知（フライヤー画像確認）
+URL:https://x.com/totsumal/status/2138233750282744092
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:rundan-06-2027-01-05@funkot-parties.yasuyuki
+DTSTAMP:20261231T031156Z
+DTSTART;TZID=Asia/Tokyo:20270105T190000
+DTEND;TZID=Asia/Tokyo:20270105T223000
+SUMMARY:【Funkot?】RUNDAN 06（totsumal 出演）
+LOCATION:渋谷 Another Dimension（渋谷区宇田川町11-6 渋谷宇多川KKビル8階）
+DESCRIPTION:確度: tentative（未確定）\n確度根拠: 監視Funkot主催 totsumal 本人が出演告知。本文は「インドネシア音楽・文化の交流会、オールジャンル的」で Funkot 明記なし。出演者 djenokizu の投稿（totsumal が RT）に「funkot等々の音楽に混ざりながらアニソンDJ」とあり、Funkot がジャンルとして挙がるが中心かは不明のため暫定。フライヤー: RUNDAN 06、JAN 05 TUE、All You can eat Indonesian cuisine、sabu / Shun / totsumal / Uru / えのきづ / りゅっぱち、19:00-22:30、2000 Inc. 2D、Foreigner ¥1\,000- Inc. 1D。本人枠時刻は未公表。djenokizu: https://x.com/djenokizu/status/2138291485208703114\nhttps://x.com/totsumal/status/2138235559688745368\nsource: X totsumal 告知（フライヤー画像確認）
+URL:https://x.com/totsumal/status/2138235559688745368
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:enak-friday-2027-01-08@funkot-parties.yasuyuki
 DTSTAMP:20261225T030319Z
 DTSTART;TZID=Asia/Tokyo:20270108T190000
