@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "updated_at": "2026-12-31T12:11:56.745+09:00",
+  "updated_at": "2027-01-02T12:12:44.006+09:00",
   "legacy_note": "Community FUNKOTERカレンダー (6adnfsugrse11b4kaah1tjdb2o@group.calendar.google.com) is read-only and stale; this store is the new source of truth.",
   "events": [
     {
@@ -590,9 +590,9 @@
       "end": "2027-02-26T00:00:00+09:00",
       "url": "https://x.com/nuxyotaurus/status/2137510072976810257",
       "source": "X funkot_info RT（@nuxyotaurus 事後報告・次回フライヤー画像確認）",
-      "notes": "確度根拠: フライヤーに #Funkot #EnakAngel。本文「次回はVRCで2月に開催」。フライヤーは 2/25(Thu) 21:00-24:00、VRChat、Join to DJ / Group+(ENAK.6958)。2027-02-25 は木曜なので 2027 年。TT: 21:00-22:00 TeNgusa / 22:00-23:00 Donchan / 23:00-24:00 rue。",
+      "notes": "確度根拠: フライヤーに #Funkot #EnakAngel。本文「次回はVRCで2月に開催」。フライヤーは 2/25(Thu) 21:00-24:00、VRChat、Join to DJ / Group+(ENAK.6958)。2027-02-25 は木曜なので 2027 年。TT: 21:00-22:00 TeNgusa / 22:00-23:00 Donchan / 23:00-24:00 rue。 | 2027-01-02: nuxyotaurus が「TeNgusaが出演被りのため代わりにnuxyotaurusがDJやります」と告知（funkot_info RT 2138280834277003384、元 2138158599075770835）。フライヤー TT は 21:00-22:00 nuxyotaurus / 22:00-23:00 Donchan / 23:00-24:00 rue。#Funkot #EnakAngel のため confirmed 維持。",
       "status": "confirmed",
-      "sync_state": "synced",
+      "sync_state": "pending",
       "google_event_id": "klaqnlgtu2p76lve41vnuqlcug",
       "last_sync_error": null,
       "last_synced_at": "2026-12-30T12:05:40+09:00"
